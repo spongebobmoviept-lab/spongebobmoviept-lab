@@ -1,38 +1,44 @@
-Self-taught builder. Three things live here: **[Ruthless Composer](https://github.com/spongebobmoviept-lab/RuthlessComposer)** and other [free tools for Control4](#user-content-control4), **[Ruthless Controller Relay](https://github.com/spongebobmoviept-lab/RuthlessControllerRelay)**, which turns a gamepad into a HOTAS for flight sims, and a **[family of self-hosted apps for Plex](#user-content-plex-apps)**.
+Self-taught builder. Everything here is free to use.
+
+**[Control4](#user-content-control4)** &nbsp;·&nbsp; **[Flight sims](#user-content-relay)** &nbsp;·&nbsp; **[Plex](#user-content-plex-apps)**
 
 <a name="control4"></a>
 
 <p align="center">
-  <a href="#user-content-control4"><img src="assets/control4.svg" width="100%" alt="Tools for Control4: a program for dealers, and drivers that stay inside the house."></a>
+  <a href="https://github.com/spongebobmoviept-lab/RuthlessComposer"><img src="assets/composer.png" width="100%" alt="Ruthless Composer: program Control4 from the computer you like. Windows, Mac and Linux."></a>
 </p>
 
-<a href="https://github.com/spongebobmoviept-lab/RuthlessComposer"><img align="right" width="46%" src="https://raw.githubusercontent.com/spongebobmoviept-lab/RuthlessComposer/main/docs/system-design.png" alt="Ruthless Composer: System Design with a demo project"></a>
+<p align="center">
+  <b><a href="https://github.com/spongebobmoviept-lab/RuthlessComposer/releases">Download</a></b> &nbsp;·&nbsp;
+  <b><a href="https://github.com/spongebobmoviept-lab/RuthlessComposer/blob/main/docs/README.md">Guide</a></b> &nbsp;·&nbsp;
+  <a href="https://github.com/spongebobmoviept-lab/RuthlessComposer/blob/main/docs/coming-from-composer.md">Coming from Composer Pro</a> &nbsp;·&nbsp;
+  <a href="https://github.com/spongebobmoviept-lab/RuthlessComposer/issues/new/choose">Report a bug</a>
+</p>
 
-### [Ruthless Composer](https://github.com/spongebobmoviept-lab/RuthlessComposer) &nbsp; ![Alpha](https://img.shields.io/badge/alpha-eb5e28)
+**Set up and service Control4 systems on Windows, Mac or Linux, for free.** If you know Composer Pro, you already know your way around.
 
-**Set up and look after Control4 systems, on Windows, Mac and Linux.**
+- **System Design, Connections, Media, Agents and Programming** are where you expect them.
+- **Double-click any device to run it**: a dimmer, a thermostat, a TV, a whole audio matrix.
+- **Test a room from your chair** with an SR-260 or Halo on your monitor.
+- **No more pile of extra programs.** Diagnostics, logs, updates, network scan, cameras and OvrC are built in.
 
-- Double-click any device and control it directly: lights, thermostats, amplifiers, live cameras.
-- Programming, connections, drivers, agents and backups in one fast window.
-- Tells you about updates, and you decide when.
+It's an alpha for dealers and installers. Try it on a test system first, and [tell me what breaks](https://github.com/spongebobmoviept-lab/RuthlessComposer/issues/new/choose).
 
-[Download](https://github.com/spongebobmoviept-lab/RuthlessComposer/releases) &nbsp; [Report a problem](https://github.com/spongebobmoviept-lab/RuthlessComposer/issues/new/choose) &nbsp; [Source code](https://github.com/spongebobmoviept-lab/RuthlessComposer)<br clear="all">
+### Free Control4 drivers
 
-<br clear="all">
-
-**Free drivers**
-
-| Driver | What it does |
+| Driver | What you get |
 |---|---|
-| [Control4 Web](https://github.com/spongebobmoviept-lab/control4-web) | A web page of the house, served by the controller itself. No cloud |
-| [Apple TV over IP](https://github.com/spongebobmoviept-lab/control4-apple-tv-ip) | Controls an Apple TV like the iPhone remote does. No Apple ID, no bridge (beta) |
-| [Daikin ONE](https://github.com/spongebobmoviept-lab/daikin-one-local-control4) | Daikin ONE and ONE+ thermostats on your own network |
-| [Hayward OmniLogic](https://github.com/spongebobmoviept-lab/hayward-omnilogic-local-control4) | Pool controllers on your own network, also with the internet down |
-| [Yamaha RX500A](https://github.com/spongebobmoviept-lab/yamaha-rx500a-control4-driver) | The receiver over IP with live feedback, or over IR |
+| **[Control4 Web](https://github.com/spongebobmoviept-lab/control4-web)** | Your house in any web browser, served by the controller itself. No cloud |
+| **[Apple TV over IP](https://github.com/spongebobmoviept-lab/control4-apple-tv-ip)** | Works an Apple TV the way the iPhone remote does. No Apple ID and no extra box (beta) |
+| **[Daikin ONE](https://github.com/spongebobmoviept-lab/daikin-one-local-control4)** | Daikin ONE and ONE+ thermostats, controlled on your own network |
+| **[Hayward OmniLogic](https://github.com/spongebobmoviept-lab/hayward-omnilogic-local-control4)** | Your pool and spa, even when the internet is down |
+| **[Yamaha RX500A](https://github.com/spongebobmoviept-lab/yamaha-rx500a-control4-driver)** | Yamaha receivers over the network with live feedback, or over IR |
 
-<sub>Not made or supported by Control4 or the makers of these devices.</sub>
+<sub>Independent projects, not made or supported by Control4 or the makers of these devices.</sub>
 
 <br>
+
+<a name="relay"></a>
 
 <p align="center">
   <a href="https://github.com/spongebobmoviept-lab/RuthlessControllerRelay"><img src="assets/hero.svg" width="100%" alt="Ruthless Controller Relay. Fly with the controller you already own: it turns a PS4, PS5 or Xbox controller into a real HOTAS joystick, or a clean regular gamepad, in any Windows game."></a>
